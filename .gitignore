@@ -1,0 +1,44 @@
+# === 飞书股票机器人 .gitignore ===
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 环境变量 / 敏感信息
+.env
+*.pem
+*.key
+*.pfx
+FEISHU_APP_ID*
+FEISHU_APP_SECRET*
+IWENCAI_API_KEY*
+IWENCAI_BASE_URL*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 缓存
+*.csv
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
+# SCF 本地缓存
+.tradingagents/
